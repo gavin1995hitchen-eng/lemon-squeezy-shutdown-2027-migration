@@ -1,5 +1,9 @@
 # Lemon Squeezy Shutdown (March 31, 2027) — Migration Guide & MIT D1 Importer
 
+[![Watch 37s ZeroRail Edge Walkthrough](https://zerorail-demo.cojenapps.workers.dev/media/zerorail-poster.png)](https://zerorail-demo.cojenapps.workers.dev/videos.html)
+
+*Related guides: [Video Walkthrough Hub](https://zerorail-demo.cojenapps.workers.dev/videos.html) · [Migration Playbook](https://zerorail-demo.cojenapps.workers.dev/solutions/lemon-squeezy-migration.html) · [Keygen.sh Alternative on Cloudflare D1](https://zerorail-demo.cojenapps.workers.dev/guides/keygen-sh-alternative-cloudflare-d1.html) · [DEV.to Deep-Dive Tutorial](https://dev.to/cojenapps/lemon-squeezy-shuts-down-march-31-2027-self-hosting-license-keys-on-cloudflare-workers-d1-with-14ab)*
+
 Lemon Squeezy is shutting down permanently on **March 31, 2027**. This repo keeps the verified timeline, honest caveats around Stripe Managed Payments, a neutral comparison of replacement Merchant of Record (MoR) platforms, and a zero-dependency MIT script for migrating existing license keys into **Cloudflare D1** without ever storing plaintext keys in SQL dumps.
 
 > **Free browser version (zero uploads):** If you prefer converting your CSV right in the browser using Web Crypto HMAC-SHA256 (no server requests, nothing leaves your machine), use the free converter at [zerorail-demo.cojenapps.workers.dev/tools/lemonsqueezy-to-d1.html](https://zerorail-demo.cojenapps.workers.dev/tools/lemonsqueezy-to-d1.html).
