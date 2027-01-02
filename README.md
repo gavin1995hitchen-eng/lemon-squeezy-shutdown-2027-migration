@@ -112,8 +112,20 @@ MIT License — see [LICENSE](./LICENSE). No external Python packages required.
 
 This guide and the MIT importer scripts are provided as technical migration notes — **not legal, tax, or financial advice**. Independent project, not affiliated with Lemon Squeezy, Stripe, Paddle, Polar.sh, Gumroad, Creem, Dodo Payments, or Cloudflare.
 
+## Free vs Paid Scope
+
+| Component | Free (This Repo + `zerorail-lite` MIT) | Paid (`ZeroRail Edge` Solo / Team) |
+| --- | --- | --- |
+| LS shutdown timeline, MoR matrix & cutover checklist | Included | Included |
+| `scripts/import_lemonsqueezy.py` + free [browser wizard](https://zerorail-demo.cojenapps.workers.dev/tools/lemonsqueezy-to-d1.html) | Included | Included |
+| `migrations/0001_init.sql` + MIT `crypto.ts` subset | Included | Included |
+| Deployable Worker router (`worker/index.ts`) | **Not included** (build your own) | **Included** |
+| Gumroad Ping + Polar.sh webhook handlers & race guards | **Not included** | **Included** |
+| Atomic D1 seat caps, `/api/license/deactivate` & ES256 issuer | **Not included** | **Included** |
+| Guided sandbox UI + Vitest & pytest suites | **Not included** | **Included** |
+
 If you're looking for the author's other tools:
-- **Free MIT Worker + D1 template (`zerorail-lite`):** [github.com/gavin1995hitchen-eng/zerorail-lite](https://github.com/gavin1995hitchen-eng/zerorail-lite)
+- **Free MIT building blocks & D1 schema (`zerorail-lite` — NOT a deployable Worker):** [github.com/gavin1995hitchen-eng/zerorail-lite](https://github.com/gavin1995hitchen-eng/zerorail-lite)
 - **Free zero-upload browser CSV → D1 SQL converter:** [zerorail-demo.cojenapps.workers.dev/tools/lemonsqueezy-to-d1.html](https://zerorail-demo.cojenapps.workers.dev/tools/lemonsqueezy-to-d1.html)
 - **YouTube Walkthroughs:** [4:25 Migration & D1 Sandbox Demo](https://youtu.be/fy87xRcDTU4) · [23s Lemon Squeezy Shutdown Short](https://youtube.com/shorts/VbbHuRB0qBM)
 - **Optional paid starter kit (ZeroRail Edge):** If you'd rather skip building the full Gumroad Ping + Polar.sh Standard Webhooks handlers, atomic `/api/license/deactivate`, and 72h ES256 offline leases yourself, I maintain ZeroRail Edge ([live D1 sandbox](https://zerorail-demo.cojenapps.workers.dev), `100.00/100` on [Open Project Directory](https://unaveragetech.github.io/open-project-directory/project/zerorail-edge/) — currently US$18.85 one-time with code `MIGRATE27` at [cojen.gumroad.com/l/qiesnh/MIGRATE27](https://cojen.gumroad.com/l/qiesnh/MIGRATE27)). Everything needed to migrate your existing keys manually is right here for free.
